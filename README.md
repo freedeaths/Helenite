@@ -4,6 +4,10 @@ This project is inspired by [Perlite](https://github.com/secure-77/Perlite).
 
 This project is fully vibe coding from scratch (only based on `Perlite` repo)
 
+## License scope
+
+[MITNC-1.0](LICENSE) applies only to the original source and tests listed there. Demo and Publish vaults, third-party materials, and the copied Perlite Wiki section below are outside the grant.
+
 ## Required Obsidian Settings (unchecked)
 
 > Copied from [Perlite Wiki](https://github.com/secure-77/Perlite/wiki/03---Perlite-Settings#required-settings)
